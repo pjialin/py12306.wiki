@@ -1,5 +1,3 @@
-# macOS安装部署教程
-
 ### 环境配置
 
 macOS默认的`python`版本为`2.7.X`，项目运行需要`python3`环境，因此首先安装`python3`。推荐使用`Homebrew`安装：
